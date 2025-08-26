@@ -107,3 +107,44 @@ temp/
 tmp/
 uploads/
 exports/
+
+# Sensitive configuration files
+**/creds.json
+**/credentials.json
+**/config.json
+**/secrets.json
+**/api_keys.json
+**/aws_credentials.json
+**/databricks.json
+deepagents/creds/creds.json
+react-eda-agent/backend/config/databricks.json
+
+# Environment files
+.env
+.env.local
+.env.production
+.env.development
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
